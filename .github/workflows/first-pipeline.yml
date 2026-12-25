@@ -1,5 +1,5 @@
-steps:
--name: KolaSoft First Pipeline
+[200~
+name: KolaSoft First Pipeline
 
 on:
   workflow_dispatch:
@@ -38,3 +38,4 @@ jobs:
 
       - name: Completion Message
         run: echo "Pipeline completed successfully"
+
