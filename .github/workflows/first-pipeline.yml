@@ -1,0 +1,23 @@
+name: KolaSoft First Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Welcome to KolaSoft Solutions"
+
+      - name: Check Operating System
+        run: uname -a
+
+      - name: Check Date
+        run: date
+
+      - name: Deployment Message
+        run: echo "Pipeline completed successfully"
