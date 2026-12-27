@@ -51,5 +51,10 @@ jobs:
             exit 1
           fi
 
+      - name: Test Quality Gate
+        run: |
+          echo "Testing production quality gate"
+          exit 1
+
       - name: Completion Message
         run: echo "Pipeline completed successfully"
