@@ -35,6 +35,21 @@ jobs:
       - name: Check Current User
         run: whoami
 
+      - name: Display Application Name
+        env:
+          APP_NAME: ${{ vars.APP_NAME }}
+        run: echo "Application Name is $APP_NAME"
+
+      - name: Verify Repository Secret
+        env:
+          DEMO_PASSWORD: ${{ secrets.DEMO_PASSWORD }}
+        run: |
+          if [ -n "$DEMO_PASSWORD" ]; then
+            echo "Secret successfully retrieved"
+          else
+            echo "Secret is missing"
+            exit 1
+          fi
+
       - name: Completion Message
         run: echo "Pipeline completed successfully"
-
