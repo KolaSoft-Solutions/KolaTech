@@ -48,8 +48,13 @@ jobs:
             echo "Secret successfully retrieved"
           else
             echo "Secret is missing"
-            exit 1
+            exit 1 
           fi
+
+      - name: Test Quality Gate
+        run: |
+          echo "Testing production quality gate"
+          exit 0
 
       - name: Completion Message
         run: echo "Pipeline completed successfully"
